@@ -1,0 +1,4 @@
+Phase,Pooled XGBoost,Segmented XGBoost,SARIMAX (national),Best Model
+Pre-COVID (2019),0.0925,0.1057,0.0434,Pooled XGBoost
+Disruption (2020-2021),0.4175,0.4661,0.8913,Pooled XGBoost
+Recovery (2022-2025),0.1208,0.1344,0.6919,Pooled XGBoost
